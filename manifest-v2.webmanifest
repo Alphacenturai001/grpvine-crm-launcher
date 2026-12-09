@@ -1,0 +1,25 @@
+{
+  "id": "./",
+  "name": "GRPVine GROUP CRM Launcher",
+  "short_name": "GRPVine CRM",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#101C20",
+  "theme_color": "#101C20",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "description": "Branded home-screen shortcut to your existing private GRPVine GROUP CRM."
+}
